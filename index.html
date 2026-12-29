@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sección Sindical - Defensa y Derechos Laborales</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabecera y Menú -->
+    <header>
+        <div class="contenedor nav-flex">
+            <div class="logo">SINDICATO <span>TRABAJADORES</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#comunicados">Comunicados</a></li>
+                    <li><a href="#documentos">Convenios y PDF</a></li>
+                    <li><a href="#contacto" class="btn-nav">Afíliate / Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Portada -->
+    <section id="inicio" class="hero">
+        <div class="contenedor">
+            <h1>Defendiendo tus derechos en el centro de trabajo</h1>
+            <p>Información transparente, asesoramiento laboral y apoyo colectivo para toda la plantilla.</p>
+            <a href="#contacto" class="btn-principal">Contactar con los delegados</a>
+        </div>
+    </section>
+
+    <!-- Sección de Comunicados / Noticias -->
+    <section id="comunicados" class="seccion">
+        <div class="contenedor">
+            <h2>Últimos Comunicados</h2>
+            <div class="grid-cards">
+                
+                <article class="card">
+                    <span class="fecha">29 de diciembre, 2026</span>
+                    <h3>Calendario laboral para el próximo año</h3>
+                    <p>Ya está disponible el acuerdo sobre los turnos, festivos y días de libre disposición aprobado en la última reunión.</p>
+                    <a href="#documentos" class="enlace">Ver documento &rarr;</a>
+                </article>
+
+                <article class="card">
+                    <span class="fecha">15 de diciembre, 2026</span>
+                    <h3>Revisión salarial y actualización de tablas</h3>
+                    <p>Resumen de las propuestas presentadas por la sección sindical en la mesa de negociación con la empresa.</p>
+                    <a href="#documentos" class="enlace">Leer acta completa &rarr;</a>
+                </article>
+
+                <article class="card">
+                    <span class="fecha">02 de diciembre, 2026</span>
+                    <h3>Horarios de atención sindical</h3>
+                    <p>Recordamos a toda la plantilla los horarios presenciales y vías de contacto confidencial para consultas laborales.</p>
+                    <a href="#contacto" class="enlace">Pedir cita &rarr;</a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Documentos Descargables -->
+    <section id="documentos" class="seccion fondo-gris">
+        <div class="contenedor">
+            <h2>Documentación y Convenios</h2>
+            <p class="subtitulo">Descarga los documentos oficiales en formato PDF.</p>
+            
+            <ul class="lista-docs">
+                <li>
+                    <span>📄 <strong>Convenio Colectivo Vigente</strong> (Texto completo)</span>
+                    <a href="documentos/convenio.pdf" target="_blank" class="btn-descarga">Descargar PDF</a>
+                </li>
+                <li>
+                    <span>📅 <strong>Calendario Laboral Oficial</strong></span>
+                    <a href="documentos/calendario.pdf" target="_blank" class="btn-descarga">Descargar PDF</a>
+                </li>
+                <li>
+                    <span>💶 <strong>Tablas Salariales Actualizadas</strong></span>
+                    <a href="documentos/tablas-salariales.pdf" target="_blank" class="btn-descarga">Descargar PDF</a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto y Afiliación -->
+    <section id="contacto" class="seccion">
+        <div class="contenedor">
+            <h2>Contacto y Afiliación</h2>
+            <div class="contacto-grid">
+                
+                <div class="info-contacto">
+                    <h3>¿Tienes alguna duda laboral?</h3>
+                    <p>Todas las consultas son estrictamente confidenciales. Puedes escribirnos a través del formulario o acudir directamente al local sindical.</p>
+                    <ul>
+                        <li><strong>Correo:</strong> contacto@tusindicato.org</li>
+                        <li><strong>Teléfono / WhatsApp:</strong> 600 000 000</li>
+                        <li><strong>Horario de atención:</strong> Lunes a Viernes, de 10:00 a 14:00h</li>
+                    </ul>
+                </div>
+
+                <!-- Formulario conectado a Formspree (Sustituye TU_ID_AQUI por tu código de formspree.io) -->
+                <form action="https://formspree.io" method="POST" class="formulario">
+                    <label for="nombre">Nombre o Alias</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+
+                    <label for="email">Correo electrónico de contacto</label>
+                    <input type="email" id="email" name="email" required placeholder="tucorreo@ejemplo.com">
+
+                    <label for="motivo">Motivo de consulta</label>
+                    <select id="motivo" name="motivo">
+                        <option value="consulta">Consulta laboral / Nóminas</option>
+                        <option value="afiliacion">Quiero afiliarme</option>
+                        <option value="denuncia">Comunicar una incidencia</option>
+                    </select>
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Escribe aquí tu consulta..."></textarea>
+
+                    <div class="rgpd">
+                        <input type="checkbox" id="privacidad" required>
+                        <label for="privacidad">He leído y acepto la <a href="#privacidad-modal">Política de Privacidad</a>. Entiendo que mis datos serán tratados de forma confidencial.</label>
+                    </div>
+
+                    <button type="submit" class="btn-principal">Enviar mensaje</button>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página y Aviso Legal -->
+    <footer>
+        <div class="contenedor">
+            <p>&copy; 2026 Sección Sindical de Trabajadores. Todos los derechos reservados.</p>
+            <p class="legal" id="privacidad-modal">
+                <strong>Protección de Datos (RGPD):</strong> Los datos enviados mediante el formulario se utilizan exclusivamente para atender consultas laborales o gestionar solicitudes de afiliación sindical, bajo estricto deber de confidencialidad y sin cesión a terceros.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
